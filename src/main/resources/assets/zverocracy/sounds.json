@@ -1,0 +1,6 @@
+{
+  "air_raid": {
+    "subtitle": "Воздушная тревога",
+    "sounds": [ "zverocracy:air_raid" ]
+  }
+}
